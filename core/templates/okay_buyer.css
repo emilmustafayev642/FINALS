@@ -1,0 +1,32 @@
+body { 
+background-color: #F5DEB3; 
+height: 100vh; 
+display: flex; 
+align-items: center; 
+justify-content: center; 
+text-align: center;
+font-family: sans-serif;
+}
+
+
+.card {
+padding: 50px;
+border-radius: 20px;
+background: rgba(255, 255, 255, 0.6);
+backdrop-filter: blur(10px);
+border: none;
+box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+h1 {
+font-weight: bold;
+color: #222;
+}
+
+
+.icon {
+font-size: 50px;
+color: #28a745;
+margin-bottom: 20px;
+}

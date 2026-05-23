@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vantura | Enhanced Buyer Portal</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+    <link rel="stylesheet" href="index_buyer.html">
+
+    <style>
+
+       
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+
+
+        .split-layout { display: flex; height: 100vh; width: 100vw; overflow: hidden; }
+
+
+
+        /* LEFT SIDE: Architectural Background */
+
+        .image-section {
+
+            flex: 1.2;
+
+            background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop');
+
+            background-color: #222;
+
+            background-position: center;
+
+            background-size: cover;
+
+            position: relative;
+
+        }
+
+        .image_style {
+
+            position: absolute;
+
+            inset: 0;
+
+            background: rgba(0, 0, 0, 0.2);
+
+        }
+
+
+
+        /* RIGHT SIDE: Wheat Section */
+
+        .form-section {
+
+            flex: 1;
+
+            background: #F5DEB3;
+
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+
+            padding: 20px;
+
+        }
+
+
+
+        .glass-box {
+
+            width: 100%;
+
+            max-width: 480px;
+
+            max-height: 90vh;
+
+            overflow-y: auto; 
+
+            background: rgba(255, 255, 255, 0.45);
+
+            backdrop-filter: blur(25px);
+
+            -webkit-backdrop-filter: blur(25px);
+
+            border: 1px solid rgba(255, 255, 255, 0.8);
+
+            padding: 40px 30px;
+
+            text-align: center;
+
+            border-radius: 24px;
+
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+
+        }
+
+
+
+        /* Branding 67*/
+
+        .brand-logo {
+
+            font-size: 2.8rem;
+
+            color: #222;
+
+            font-weight: 800;
+
+            letter-spacing: -2px;
+
+            text-transform: lowercase;  
+            
+            font-style: italic;
+
+        }
+
+
+
+        .tagline {
+
+            font-size: 0.7rem;
+
+            text-transform: uppercase;
+
+            letter-spacing: 3px;
+
+            color: #777;
+
+            margin-bottom: 25px;
+
+        }
+
+
+
+        
+
+        .view-container {
+
+            display: none;
+
+            animation: slideIn 0.4s ease-out forwards;
+
+        }
+
+
+
+        .view-container.active {
+
+            display: flex;
+
+            flex-direction: column;
+
+        }
+
+
+
+        @keyframes slideIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+
+
+        .input-group {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 12px;
+
+            margin-bottom: 12px; }
+
+       
+
+        .field-wrapper {
+
+            position: relative;
+
+            text-align: left;
+
+            margin-bottom: 12px;
+
+        }
+
+
+
+        .field-wrapper i {
+
+            position: absolute;
+
+            left: 14px;
+
+            top: 15px;
+
+            color: #999;
+
+            font-size: 0.9rem;
+
+        }
+
+       
+
+        input, select {
+
+            width: 100%;
+
+            padding: 12px 12px 12px 40px;
+
+            background: rgba(255, 255, 255, 0.9);
+
+            border: 1px solid rgba(0,0,0,0.05);
+
+            border-radius: 12px;
+
+            outline: none;
+
+            font-size: 0.9rem;
+
+            transition: 0.3s;
+
+        }
+
+
+
+        input:focus {
+
+            border-color: #222;
+
+            background: #fff;
+
+        }
+
+
+
+        label {
+
+            display: block;
+
+            font-size: 0.75rem;
+
+            font-weight: 700;
+
+            color: #555;
+
+            margin-bottom: 5px;
+
+            text-transform: uppercase;
+
+        }
+
+
+
+        /* Buttons 67*/
+
+        .role-btn {
+
+            background: white;
+
+            border: 1px solid #ddd;
+
+            padding: 20px;
+
+            border-radius: 15px;
+
+            cursor: pointer;
+
+            font-size: 1.1rem;
+
+            font-weight: 600;
+
+            margin-bottom: 12px;
+
+            transition: 0.3s;
+
+        }
+
+
+
+        .role-btn:hover {
+
+            border-color: #222;
+
+            transform: translateY(-2px);
+
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+
+        }
+
+
+
+        .btn-main {
+
+            background: #222;
+
+            color: #fff;
+
+            border: none;
+
+            padding: 16px;
+
+            border-radius: 12px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            margin-top: 10px;
+
+            transition: 1s;
+
+        }
+
+
+
+        .btn-main:hover {
+
+            background: #000;
+
+            transform: translateY(-2px);
+
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+        }
+
+
+
+        .back_style {
+
+            margin-top: 20px;
+
+            font-size: 0.85rem;
+
+            color: #888;
+
+            cursor: pointer;
+
+            text-decoration: underline;
+
+        }
+
+
+
+       
+
+     
+
+        @media (max-width: 900px) { .image-section { display: none; } .form-section { width: 100vw; } }
+
+
+
+    </style>
+
+
+
+
+
+</head>
+
+<body>
+
+
+
+    <div class="split-layout">
+
+        <div class="image-section"><div class="image_style"></div></div>
+
+
+
+        <div class="form-section">
+
+            <div class="glass-box">
+
+                <h1 class="brand-logo"><span style="font-size: 3.5rem; font-style: italic;">V</span>antura</h1>
+
+               
+
+
+
+                <div id="role-view" class="view-container active">
+
+                    <p style="margin-bottom: 20px; color: #555;">Welcome. Please identify your role.</p>
+
+                    <button class="role-btn" onclick="showView('buyer-view')" style="width: 100%;">
+
+                        <i class="fa-solid fa-cart-shopping" style="margin-right: 10px;"></i> Buyer
+
+                    </button>
+
+                    <button class="role-btn" onclick="showView('seller-view')" style="width: 100%;">
+
+                        <i class="fa-solid fa-store" style="margin-right: 10px;"></i> Seller
+
+                    </button>
+
+                </div>
+
+
+
+                <div id="buyer-view" class="view-container">
+                    <form id="buyer-form">
+                        <div class="input-group">
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" placeholder="First Name" required>
+                            </div>
+
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" placeholder="Last Name" required>
+                            </div>
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-envelope"></i>
+                                <input type="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" placeholder="Password" required>
+                            </div>
+                        </div>
+        
+                        <div class="field-wrapper">
+                            <i class="fa-solid fa-earth-americas"></i>
+                            <select required> <option value="" disabled selected>Country</option>
+                                <option>Azerbaijan</option>
+                            </select>
+                        </div>
+
+                        <a href="index_buyer.html"><button type="button" class="btn-main" style="width: 100%;">Sign Up</button></a>
+                    </form>
+                    <div class="back_style" onclick="showView('role-view')">← Return </div>
+                </div>
+
+
+
+                <div id="seller-view" class="view-container">
+
+                    <h2 style="font-size: 4rem; color: #d9534f; font-weight: 900;">404</h2>
+
+                    <p style="color: #666; margin-bottom: 25px;">Seller registration is currently closed in your region.</p>
+
+                    <button class="btn-main" onclick="showView('role-view')" style="width: 100%;">Return to Selection</button>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+<script>
+    // ADD THIS SECTION HERE:
+    document.getElementById('buyer-form').addEventListener('submit', function(e) {
+        e.preventDefault(); 
+        console.log("Form submitted successfully!");
+    });
+
+    // Keep your existing function below:
+    function showView(id) {
+        document.querySelectorAll('.view-container').forEach(v => v.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+    }
+</script>
+
+
+
+</body>
+
+</html>

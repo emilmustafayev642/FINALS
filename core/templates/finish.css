@@ -1,0 +1,169 @@
+
+body {
+background-color: #F5DEB3;
+font-family: 'Inter', sans-serif;
+padding: 40px 0;
+}
+
+.finish-card {
+background: rgba(255, 255, 255, 0.4);
+backdrop-filter: blur(15px);
+border: 1px solid rgba(255, 255, 255, 0.7);
+border-radius: 25px;
+padding: 30px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.section-title {
+font-weight: 800;
+font-size: 1.1rem;
+border-bottom: 2px solid #8b7355;
+padding-bottom: 5px;
+margin-bottom: 15px;
+}
+
+
+.price-row {
+display: flex;
+justify-content: space-between;
+margin-bottom: 8px;
+}
+
+
+.price-total {
+font-size: 1.5rem;
+font-weight: 900;
+color: #222;
+border-top: 1px solid #ccc !important;
+}
+
+
+.input-group-text {
+background: #222;
+color: white;
+border: none;
+}
+
+.btn-apply {
+background: #8b7355;
+color: white;
+font-weight: 700;
+border: none;
+}
+
+
+.btn-apply:hover {
+background: #6d5a43;
+color: white;
+}
+
+.btn-send {
+background: #222;
+color: white;
+font-weight: 700;
+border-radius: 12px;
+transition: 0.3s;
+}
+
+
+.btn-send:hover {
+background: #000;
+transform: translateY(-3px);
+}
+
+    
+        
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 25px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+
+.financial-header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.old-offer { 
+    text-decoration: line-through; 
+    color: #888; 
+    font-size: 1.5rem; 
+}
+
+.current-offer { 
+    font-size: 2.5rem; 
+    font-weight: 900; 
+    color: #28a745; 
+}
+
+/* Progress Bar Section */
+.inventory-bar-container {
+    margin: 40px 0;
+}
+
+.progress {
+    height: 40px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.05);
+    font-weight: 800;
+}
+
+/* Product List */
+.product-item {
+    background: rgba(255,255,255,0.6);
+    border-radius: 15px;
+    padding: 15px 25px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-drop {
+    font-weight: 800;
+    color: #dc3545;
+}
+
+/* Bottom Status Stats */
+.bottom-stats {
+    background: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.stat-item span {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+.stat-item strong {
+    font-size: 1.2rem;
+}
+
+.btn-confirm {
+    background: #222;
+    color: white;
+    width: 100%;
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: 800;
+    margin-top: 20px;
+    border: none;
+}
+
+
+

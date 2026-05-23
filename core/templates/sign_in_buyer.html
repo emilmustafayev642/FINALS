@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vantura | Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="../img/favicon.svg">  
+    <link rel="stylesheet" href="sign_in_buyer.css">    
+    
+</head>
+<body>
+
+    <div class="glass-box">
+        <h1 class="brand-logo"><span class="brand-accent">V</span>antura</h1>
+        <p class="form-subtitle">Welcome back! Please login.</p>
+
+        <form id="loginForm">
+            <div class="field-wrapper">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" class="input-style" placeholder="Username" required>
+            </div>
+
+            <div class="field-wrapper">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" class="input-style" placeholder="Password" required>
+            </div>
+
+            <button type="submit" class="btn-login">Login</button>
+        </form>
+
+        <div class="signup-container">
+            <p class="signup-text">
+                Don't have an account? 
+                <a href="index_main_check.html" class="signup-link">Sign Up</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Proper redirect logic
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            // Browser has checked 'required' fields, now we go to the portal
+            window.location.href = "index_buyer.html";
+        });
+    </script>
+
+</body>
+</html>

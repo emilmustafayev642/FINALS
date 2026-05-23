@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #F5DEB3;
+    color: #222;
+}
+
+/* TAB LOGIC - NO JS */
+.tab-switch {
+    display: none;
+}
+
+.page-content {
+    display: none;
+}
+
+#tab-inventory:checked ~ .inventory-content {
+    display: block;
+}
+
+#tab-requests:checked ~ .requests-content {
+    display: block;
+}
+
+/* Custom Scrollbar for the material list */
+.inventory-scroll-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.inventory-scroll-container::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+.inventory-scroll-container::-webkit-scrollbar-thumb {
+    background: #222;
+    border-radius: 10px;
+}
+
+/* Smooth jumping when clicking "Back to Top" */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Sticky header - Essential for long lists */
+.sticky-thead th {
+    position: sticky;
+    top: 0;
+    background-color: #f8f9fa !important;
+    z-index: 10;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* Sticky header for the 100-item table */
+.sticky-thead th {
+    position: sticky;
+    top: 0;
+    background-color: #f8f9fa !important;
+    z-index: 10;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* Image */
+.custom-file-upload {
+    border: 2px dashed rgba(0,0,0,0.1);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.custom-file-upload:hover {
+    background: rgba(255, 255, 255, 0.4);
+    border-color: #222;
+}
+
+.upload-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    cursor: pointer;
+    margin-bottom: 0;
+    color: #555;
+    font-size: 0.85rem;
+}
+
+.upload-label i {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+/* Navbar  */
+.navbar {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 800;
+    font-style: italic;
+    color: #222 !important;
+}
+
+.brand-accent {
+    font-size: 2.2rem;
+}
+
+.nav-link {
+    cursor: pointer;
+}
+
+/* Dashboard */
+.dashboard-wrapper {
+    padding: 40px 20px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.section-title {
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Form  */
+.form-control {
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding: 12px 15px;
+    height: auto;
+}
+
+select.form-control {
+    padding-right: 35px;
+}
+
+.btn-add {
+    background: #222;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 12px 25px;
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    background: #000;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Logout Button Customization */
+.btn-logout {
+    border: 2px solid #222;
+    color: #222;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background: #222;
+    color: #fff;
+}
+
+/* Table */
+.table {
+    background: transparent;
+}
+
+.table thead th {
+    border-top: none;
+    color: #777;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.bg-active {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* Negotiation */
+.neg-alert {
+    background: #222;
+    color: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+
+        
+.financial-header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+.old-offer {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 1.5rem;
+}
+.current-offer {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #28a745;
+}
+.product-item {
+    background: rgba(255,255,255,0.6);
+    border-radius: 15px;
+    padding: 15px 25px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+.price-drop {
+    font-weight: 800;
+    color: #dc3545;
+}
+.bottom-stats {
+    background: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+.stat-item span {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+.stat-item strong {
+    font-size: 1.2rem;
+}
+.inventory-bar-container {
+    margin: 40px 0;
+}
+.progress {
+    height: 40px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.05);
+    font-weight: 800;
+}
+
+/* Ensures tabs work if not fully covered in index_seller.css */
+.tab-switch {
+    display: none;
+}
+.page-content {
+    display: none;
+}
+#tab-inventory:checked ~ .inventory-content,
+#tab-requests:checked ~ .requests-content,
+#tab-orders:checked ~ .orders-content {
+    display: block;
+}
+
+

@@ -1,0 +1,212 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+body {
+    background-color: #F5DEB3;
+    color: #222;
+}
+
+/* Dynamic States */
+.active-accept {
+    background-color: #28a745 !important;
+    color: white !important;
+    box-shadow: 0 4px 10px rgba(40, 167, 69, 0.2);
+    border: none !important;
+}
+
+.active-reject {
+    background-color: #dc3545 !important;
+    color: white !important;
+    box-shadow: 0 4px 10px rgba(220, 53, 69, 0.2);
+    border: none !important;
+}
+
+/* MULTI-PAGE TAB LOGIC (NO JS) */
+.tab-switch {
+    display: none;
+}
+
+.page-content {
+    display: none;
+}
+
+.inventory-scroll-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.inventory-scroll-container::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+.inventory-scroll-container::-webkit-scrollbar-thumb {
+    background: #222;
+    border-radius: 10px;
+}
+
+#tab-home:checked ~ .home-content {
+    display: block;
+}
+
+#tab-projects:checked ~ .project-content {
+    display: block;
+}
+
+#tab-requests:checked ~ .requests-content {
+    display: block;
+}
+
+/* ADD PROJECT FORM TOGGLE LOGIC (NO JS) */
+#toggle-project-form {
+    display: none;
+}
+
+.project-form-area {
+    display: none;
+}
+
+#toggle-project-form:checked ~ .project-form-area {
+    display: block;
+}
+
+#toggle-project-form:checked ~ .btn-add-project {
+    display: none;
+}
+
+/* Navbar Styling */
+.navbar {
+    background: rgba(255, 255, 255, 0.5) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 800;
+    font-style: italic;
+    color: #222 !important;
+}
+
+.nav-link {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 10px 15px !important;
+}
+
+.nav-link:hover {
+    background: rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+/* Product Cards */
+.product-card {
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255,255,255,0.6);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-left: 5px solid #222;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.card-img-container {
+    height: 200px;
+    background: #fff;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #f8f9fa;
+}
+
+.product-body {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.price-text {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #222;
+}
+
+.btn-know-more {
+    background: #222;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 700;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+.btn-know-more:hover {
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* General Forms & Buttons */
+.form-control {
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding: 12px;
+}
+
+.btn-dark-custom {
+    background: #222;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 700;
+    padding: 10px 20px;
+    transition: 0.3s;
+    border: none;
+}
+
+.btn-dark-custom:hover {
+    background: #000;
+    color: #fff;
+}
+
+.feedback-area {
+    display: none;
+    background: rgba(220, 53, 69, 0.05);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid rgba(220, 53, 69, 0.1);
+}
+
+
+

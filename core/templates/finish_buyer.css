@@ -1,0 +1,58 @@
+body { 
+background-color: #F5DEB3; 
+font-family: 'Inter', sans-serif; 
+height: 100vh; 
+display: flex; 
+align-items: center; 
+justify-content: center; 
+margin: 0;
+}
+
+
+.confirmation-card { 
+background: rgba(255, 255, 255, 0.6); 
+backdrop-filter: blur(15px); 
+border: 1px solid rgba(255, 255, 255, 0.7); 
+border-radius: 30px; 
+padding: 50px; 
+text-align: center; 
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08); 
+max-width: 450px; 
+width: 90%;
+}
+
+.success-icon {
+font-size: 4rem;
+color: #28a745;
+margin-bottom: 20px;
+}
+
+
+h1 {
+font-weight: 800;
+color: #333;
+margin-bottom: 15px;
+}
+
+p {
+color: #555;
+font-size: 1.1rem;
+line-height: 1.6;
+}
+
+.btn-home {
+margin-top: 25px;
+background-color: #333;
+color: white;
+padding: 12px 30px;
+border-radius: 50px;
+text-decoration: none;
+display: inline-block;
+transition: 0.3s;
+}
+
+.btn-home:hover {
+background-color: #000;
+color: #fff;
+transform: translateY(-3px);
+}

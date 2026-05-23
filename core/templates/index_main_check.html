@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vantura | Enhanced Buyer Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="../img/favicon.svg">  
+    <link rel="stylesheet" href="index_main_check.css">
+    
+</head>
+<body>
+
+    <div class="split-layout">
+        <div class="image-section"><div class="image_style"></div></div>
+
+        <div class="form-section">
+            <div class="glass-box">
+                <h1 class="brand-logo"><span style="font-size: 3.5rem; font-style: italic;">V</span>antura</h1>
+
+                <!-- ROLE SELECTION -->
+                <div id="role-view" class="view-container active">
+                    <p style="margin-bottom: 20px; color: #555;">Welcome. Please identify your role.</p>
+                    <button class="role-btn" onclick="showView('buyer-view')" style="width: 100%;">
+                        <i class="fa-solid fa-cart-shopping" style="margin-right: 10px;"></i> Buyer
+                    </button>
+                    <button class="role-btn" onclick="showView('seller-view')" style="width: 100%;">
+                        <i class="fa-solid fa-store" style="margin-right: 10px;"></i> Seller
+                    </button>
+                </div>
+
+                <!-- BUYER VIEW -->
+                <div id="buyer-view" class="view-container">
+                    <form id="buyer-form">
+                        <div class="input-group">
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" placeholder="First Name" required>
+                            </div>
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" placeholder="Last Name" required>
+                            </div>
+                        </div>
+                        <div class="field-wrapper">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="field-wrapper">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" placeholder="Password" required>
+                        </div>
+                        <div class="field-wrapper">
+                            <i class="fa-solid fa-earth-americas"></i>
+                            <select required> 
+                                <option value="" disabled selected>Country</option>
+                                <option>Azerbaijan</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-main" style="width: 100%;">Sign Up</button>
+                    </form>
+
+                    <div style="text-align: center; margin-top: 20px;">
+                        <p style="font-size: 0.85rem; color: #555; margin-bottom: 10px;">Already have an account?</p>
+                        <a href="sign_in_buyer.html"><button type="button" class="btn-outline">Sign In</button></a>
+                        <!-- FORGOT PASSWORD BUTTON -->
+                        <a href="forgot_password.html" class="forgot-pass-link">Forgot Password?</a>
+                    </div>
+                    <div class="back_style" onclick="showView('role-view')">← Return </div>
+                </div>
+
+                <!-- SELLER VIEW -->
+                <div id="seller-view" class="view-container">
+                    <form id="seller-form">
+                        <div class="input-group">
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-building"></i>
+                                <input type="text" placeholder="Company Name" required>
+                            </div>
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <input type="text" placeholder="Business Name" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-user-tie"></i>
+                                <input type="text" placeholder="Contact Person" required>
+                            </div>
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-envelope"></i>
+                                <input type="email" placeholder="Email" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" placeholder="Password" required>
+                            </div>
+                            <div class="field-wrapper">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" placeholder="Contact Phone" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-main" style="width: 100%;">Apply as Seller</button>
+                    </form>
+
+                    <div style="text-align: center; margin-top: 20px;">
+                        <p style="font-size: 0.85rem; color: #555; margin-bottom: 10px;">Already a registered seller?</p>
+                        <a href="sign_in_seller.html" style="text-decoration: none;">
+                            <button type="button" class="btn-outline">Sign In</button>
+                        </a>
+                        <!-- FORGOT PASSWORD BUTTON -->
+                        <a href="forgot_password.html" class="forgot-pass-link">Forgot Password?</a>
+                    </div>
+                    <div class="back_style" onclick="showView('role-view')">← Return </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+    function showView(id) {
+        document.querySelectorAll('.view-container').forEach(v => v.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+    }
+
+    document.getElementById('buyer-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        window.location.href = "index_buyer.html";
+    });
+
+    document.getElementById('seller-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        window.location.href = "index_seller.html";
+    });
+</script>
+
+</body>
+</html>
